@@ -18,9 +18,9 @@ I spent 2 years building production ERP and integration systems in C#, .NET and 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**AFNOCV – AI Resume Builder**](https://github.com/adhikariganesh9813/afnocv-ai-resume-builder) | LLM app that tailors resumes and cover letters to a job description, with guardrails against invented facts · [live demo](https://mediumblue-caterpillar-247731.hostingersite.com/) | Node.js, Express, MySQL, DeepSeek |
-| [**Cooperative Perception on Edge Hardware**](https://github.com/adhikariganesh9813/cooperative-perception-edge-profiling) | Graduate research: made V2VNet **1.64x faster** without retraining and tested real-time feasibility on NVIDIA Jetson | PyTorch, CUDA, Jetson AGX Xavier |
 | [**GeoTechBrain**](https://github.com/adhikariganesh9813/geotechbrain-elearning-platform) | Live PE-exam prep platform I built solo: architecture, Stripe payments, timed exams · [geotechbrain.com](https://www.geotechbrain.com) | Node.js, Express, MySQL, Stripe |
+| [**Cooperative Perception on Edge Hardware**](https://github.com/adhikariganesh9813/cooperative-perception-edge-profiling) | Graduate research: made V2VNet **1.64x faster** without retraining and tested real-time feasibility on NVIDIA Jetson | PyTorch, CUDA, Jetson AGX Xavier |
+| [**AFNOCV – AI Resume Builder**](https://github.com/adhikariganesh9813/afnocv-ai-resume-builder) | LLM app that tailors resumes and cover letters to a job description, with guardrails against invented facts · [live demo](https://mediumblue-caterpillar-247731.hostingersite.com/) | Node.js, Express, MySQL, DeepSeek |
 | [**TurtleBot 4 Autonomous Navigation**](https://github.com/adhikariganesh9813/turtlebot4-autonomous-navigation) | SLAM mapping, AMCL localization and Nav2 path planning in a simulated warehouse | ROS 2, Gazebo, Docker |
 | [**Policy-Gradient RL**](https://github.com/adhikariganesh9813/policy-gradient-rl-inverted-pendulum) | VPG, GAE and PPO implemented in PyTorch for inverted-pendulum control (team course project) | PyTorch |
 | [**Focus Mode Desktop App**](https://github.com/adhikariganesh9813/focus-mode-desktop-app) | Cross-platform deep-work timer with analytics, CI and tests | Electron, JavaScript |
