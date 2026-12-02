@@ -2,7 +2,7 @@
 
 **Software Engineer · Backend, Data & AI/ML** — M.S. Computer Science @ Texas Tech University (Dec 2026)
 
-I spent 2 years building production ERP and integration systems in C#, .NET and SQL Server at TECDIA, a semiconductor component manufacturer in Tokyo. At Texas Tech I'm applying AI/ML: NLP research with BERT, reinforcement learning in PyTorch, and real-time cooperative perception for autonomous vehicles on edge hardware. I also build and ship full-stack products on my own.
+I spent 2 years building production ERP and integration systems in C#, .NET and SQL Server at TECDIA, a precision electronics manufacturer in Tokyo. At Texas Tech I'm applying AI/ML: NLP research with BERT, reinforcement learning in PyTorch, and real-time cooperative perception for autonomous vehicles on edge hardware. I also build and ship full-stack products on my own.
 
 🌏 English · 日本語 (JLPT N2) · हिन्दी · नेपाली  📍 Open to relocation · available January 2027
 
