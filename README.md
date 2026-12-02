@@ -4,9 +4,12 @@
 
 I spent 2 years building production ERP and integration systems in C#, .NET and SQL Server at TECDIA, a precision electronics manufacturer in Tokyo. At Texas Tech I'm applying AI/ML: NLP research with BERT, reinforcement learning in PyTorch, and real-time cooperative perception for autonomous vehicles on edge hardware. I also build and ship full-stack products on my own.
 
-🌏 English · 日本語 (JLPT N2) · हिन्दी · नेपाली  📍 Open to relocation · available January 2027
+🎯 **Open to:** Software Engineer · Backend · Data · AI/ML roles — available January 2027, open to relocation  
+🌏 English · 日本語 (JLPT N2) · हिन्दी · नेपाली
 
 ### 🛠 Tech stack
+
+[![Tech stack](https://skillicons.dev/icons?i=python,cs,dotnet,js,nodejs,express,mysql,postgres,pytorch,docker,linux,git,githubactions,ros&perline=14)](https://skillicons.dev)
 
 **Languages:** Python · C# · SQL · JavaScript · VB.NET  
 **Backend:** Node.js · Express · .NET · REST APIs · MySQL · SQL Server · PostgreSQL  
