@@ -1,7 +1,7 @@
 # Hi, I'm Ganesh 👋
 
 **Software Engineer · Data & AI** — M.S. Computer Science @ Texas Tech University (Dec 2026)
-Checkout my portfolio website here: https://adhikariganesh9813.github.io/
+**Checkout my portfolio website here: https://adhikariganesh9813.github.io/**
 
 I spent 2 years building production ERP and integration systems in C#, .NET and SQL Server at TECDIA, a precision electronics manufacturer in Tokyo. At Texas Tech I'm applying AI/ML: NLP research with BERT, reinforcement learning in PyTorch, and real-time cooperative perception for autonomous vehicles on edge hardware. I also build and ship full-stack products on my own.
 
